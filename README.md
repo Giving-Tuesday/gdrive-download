@@ -1,5 +1,7 @@
 # Google Drive Download Tools
 
+> **Archived.** This project has been replaced by **gdrive-unified** ([Giving-Tuesday/gt-gdrive-cli](https://github.com/Giving-Tuesday/gt-gdrive-cli), GivingTuesday-internal), which does everything here plus Docs/Slides upload, org-mode support and document analysis. Install it with `uv tool install git+https://github.com/Giving-Tuesday/gt-gdrive-cli`. The `gdrive-download`, `gdrive-search` and other commands keep their names. This repository is read-only and no longer maintained.
+
 A Python toolkit for searching, downloading, and organizing documents from Google Drive. One simple but important ability is **creating shortcuts (aliases) in a Google Drive folder** that link to all files matching a search pattern—useful for organizing scattered documents without moving or duplicating them. This toolkit serves as the foundation for more advanced document analysis tools used in other GivingTuesday Data Commons projects.
 
 ## Key Features
